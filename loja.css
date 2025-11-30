@@ -1,0 +1,26 @@
+body{
+    background-color: #F4B9BF;
+}
+
+.titi {
+    background-color: #7a4a2f;
+    width: 1600px;
+    height: 130px;
+    margin-top: -20px;
+    margin-left: -8px;
+    color: white;
+    padding: 20px;
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.logo {
+
+    margin-top: -190px;
+}
+
+.com{
+    display: flex;
+    justify-content:space-around
+    
+}

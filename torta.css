@@ -1,0 +1,77 @@
+body{
+    background-color: #F4B9BF;
+}
+
+.logo{
+    background-color: #7a4a2f;
+    width: 200px;
+    height: 800px;
+    margin-left: -9px;
+    margin-top: -10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.bolo{
+    color: white;
+    margin-top: -600px;
+    font-size: 60px;
+}
+
+.nomes{
+display: flex;
+flex-direction: column;
+margin-left: -9px;
+}
+
+.torta{
+width: 200px;
+height: 40px;
+font-size: 25px;
+background-color: #7a4a2f;
+color: white;
+
+}
+
+.doce{
+width: 200px;
+height: 40px;
+font-size: 25px;
+background-color: #7a4a2f;
+color: white;
+}
+
+.co{
+width: 200px;
+height: 40px;
+font-size: 25px;
+background-color: #7a4a2f;
+color: white;
+}
+
+.imgs{
+    display: flex;
+    justify-content:space-around
+
+}
+
+.limao{
+    margin-left: 200px;
+    margin-top: -180px;
+    border: 30px solid  #7a4a2f;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mo{
+margin-top: -180px;
+ border: 30px solid  #7a4a2f;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.banana{
+margin-top: -180px;
+ border: 30px solid  #7a4a2f;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
